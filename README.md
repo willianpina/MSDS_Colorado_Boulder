@@ -1,462 +1,328 @@
-<img src= 'https://images.ctfassets.net/mrbo2ykgx5lt/40632/e56bbd25a0e2d85901868cf1a45ccc3e/1200x675px-cu-boulder.jpg?&w=1056&fm=jpg' width=1000></img>
+<div align="center">
+
+# Master of Science in Data Science
+
+**Projects developed during the Master's Degree in Data Science at the University of Colorado Boulder.**
+
+Eleven academic projects covering supervised and unsupervised learning, natural language
+processing, computer vision, generative models, bioinformatics and descriptive analytics,
+implemented in Python and R and documented in notebooks, reports and presentations.
+
+[![Program: MSc Data Science](https://img.shields.io/badge/program-MSc%20Data%20Science-0F172A?style=flat-square)](#1-overview)
+[![Institution: CU Boulder](https://img.shields.io/badge/institution-University%20of%20Colorado%20Boulder-1E293B?style=flat-square)](#1-overview)
+[![Projects: 11](https://img.shields.io/badge/projects-11-0D9488?style=flat-square)](#2-project-index)
+[![Languages: Python · R](https://img.shields.io/badge/languages-Python%20%C2%B7%20R-334155?style=flat-square)](#3-repository-structure)
+[![License: MIT](https://img.shields.io/badge/license-MIT-0F172A?style=flat-square)](LICENSE)
+
+[Project index](#2-project-index) ·
+[Repository structure](#3-repository-structure) ·
+[Project details](#4-predictive-analysis-of-enem-2022-performance) ·
+[License](#15-license)
+
+</div>
 
 ---
 
-<h1 align=center>MASTER OF SCIENCE IN DATA SCIENCE</h1>
-Repository dedicated to projects developed in the Master's Degree in Data Science at the University of Colorado Boulder.
+## Contents
+
+1. [Overview](#1-overview)
+2. [Project index](#2-project-index)
+3. [Repository structure](#3-repository-structure)
+4. [Predictive Analysis of ENEM 2022 Performance](#4-predictive-analysis-of-enem-2022-performance)
+5. [BBC News Classification](#5-bbc-news-classification)
+6. [Single-Cell Perturbations Analysis](#6-single-cell-perturbations-analysis)
+7. [Histopathologic Cancer Detection](#7-histopathologic-cancer-detection)
+8. [Disaster Tweet Classification](#8-disaster-tweet-classification)
+9. [Monet-Style Image Generation with GANs](#9-monet-style-image-generation-with-gans)
+10. [Invasive Species Detection](#10-invasive-species-detection)
+11. [New York City Shooting Incident Data Analysis](#11-new-york-city-shooting-incident-data-analysis)
+12. [Analysis of the Impacts of COVID-19](#12-analysis-of-the-impacts-of-covid-19)
+13. [Data Scientist Job Market in the UK (2024)](#13-data-scientist-job-market-in-the-uk-2024)
+14. [Supervised Text Classification for Marketing Analytics](#14-supervised-text-classification-for-marketing-analytics)
+15. [License](#15-license)
 
 ---
 
-### 1.**Predictive Analysis of ENEM 2022 Performance**
+## 1. Overview
 
-#### **Introduction**
-The Exame Nacional do Ensino Médio (ENEM) holds a pivotal role in shaping Brazil's education landscape, serving as a determinant for student admissions into numerous higher education institutions in Brazil and even abroad. Leveraging the rich dataset that ENEM offers allows for a deep dive into the myriad factors that influence student performance and trends in education.
+This repository gathers the projects developed by Willian Pina in the Master's Degree in
+Data Science at the University of Colorado Boulder. Each project lives in its own folder
+and contains the notebook or report used for the analysis, together with supporting data,
+helper modules or presentation material where applicable.
 
-#### **Objective**
-Our endeavor circles around the meticulous analysis of the ENEM 2022 dataset to forecast various outcomes using supervised learning techniques. The heart of our analysis can be bifurcated into two critical pathways:
+| Item | Value |
+| --- | --- |
+| Author | Willian Pina |
+| Program | Master of Science in Data Science, University of Colorado Boulder |
+| Number of projects | 11 |
+| Main languages | Python (Jupyter notebooks) and R (R Markdown reports) |
+| License | [MIT](LICENSE) |
 
-- **Regression Analysis**: Targeted at predicting quantifiable outcomes such as student scores, utilizing regression techniques to find out the underlying patterns and correlations in student performances.
-  
-- **Classification Analysis**: Aiming to categorize students into different groups based on a set of predetermined criteria. It could be understanding their likelihood to pursue higher education or categorizing them based on their performance metrics.
-
-By weaving through the extensive data trail of ENEM 2022, we aim to unearth insights that could potentially shape educational policies, assist educational institutions in crafting tailored strategies, and help students in making informed decisions.
-
-#### **Collaboration**
-We welcome data enthusiasts, educational researchers, and policy makers to collaborate and enrich this project with diverse perspectives and expertise. Together, we can strive to make a substantial impact in the educational sphere through data-driven insights and analysis.
-
-#### **Contribution**
-Feel free to fork the repository, open issues, and submit pull requests. Your contributions will be duly acknowledged, and we look forward to building a rich repository of analyses and insights centered around the ENEM 2022 dataset.
-
-Link: [ENEM 2022 Project](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/ENEM%202022%20-%20Project/ENEM_2022_Project.ipynb)
+All metrics quoted below are taken from the notebooks and reports stored in this repository
+or from the previous version of this README.
 
 ---
 
-### 2. **BBC News Classification Project: Unsupervised and Supervised Learning Approaches**
-#### **Kaggle Notebook Analysis - Unsupervised Algorithms in Machine Learning**
+## 2. Project index
 
-#### **Introduction**
-In this project, we undertake a detailed analysis of the BBC News dataset leveraging both unsupervised and supervised learning techniques. The objective is to unravel hidden patterns and extract meaningful insights from the news articles, categorizing them accurately into predefined groups to facilitate efficient information retrieval and enhance reader experience.
-
-#### **Structure of the Repository**
-To foster a deeper understanding of the news classification process, we have structured the repository into the following sections:
-- **Exploratory Data Analysis (EDA)**: This section offers a deep dive into the dataset, showcasing detailed text analysis through tokenization, stemming, lemmatization, and visualization of word statistics to provide a comprehensive overview of the data at hand.
-- **Unsupervised Learning Models**: Here, we delve into the strategies adopted for unsupervised learning, exploring matrix factorization techniques and setting forth the evaluation metrics to gauge the performance of the built models.
-- **Supervised Learning Model Comparison**: A segment dedicated to the comparative study of various supervised learning models, discussing their performance, data efficiency, and addressing potential overfitting issues.
-- **Limitations of sklearn’s Non-negative Matrix Factorization Library**: In this part, we explore the limitations encountered while using the sklearn library, suggesting possible improvements and ways to overcome these challenges.
-
-#### **Contribution and Collaboration**
-We welcome contributions from data enthusiasts, researchers, and policy makers to enrich the project with diverse perspectives and expertise. Feel free to fork the repository, open issues, and submit pull requests. Your contributions will be duly acknowledged, and we look forward to building a rich repository of analyses and insights centered around the BBC News dataset.
-
-#### **Objective**
-The heart of our analysis can be bifurcated into two critical pathways:
-- **Regression Analysis**: Aimed at predicting quantifiable outcomes such as scores in various metrics, utilizing regression techniques to find underlying patterns and correlations in the data.
-- **Classification Analysis**: This pathway focuses on categorizing news articles into different groups based on a set of predetermined criteria, enhancing the reader's ability to find articles aligned with their interests.
-
-#### **Future Prospects**
-This project opens avenues for further research and development in the field of text classification, beckoning contributions that can aid in the crafting of educational strategies and fostering informed decision-making through data-driven insights derived from the analysis of news articles.
-
-Link: [BBC News Classification Project](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/BBC%20News%20Classification/BBC%20News%20Classification%20Kaggle.ipynb)
+| # | Project / area | Method and stack | Deliverable |
+| ---: | --- | --- | --- |
+| 1 | [Predictive Analysis of ENEM 2022 Performance](#4-predictive-analysis-of-enem-2022-performance) · Education | Supervised learning: linear regression, Random Forest regressor and classification into grade bands · Python, pandas, scikit-learn | [Notebook](<ENEM 2022 - Project/ENEM_2022_Project.ipynb>) |
+| 2 | [BBC News Classification](#5-bbc-news-classification) · NLP, unsupervised learning | TF-IDF, Non-negative Matrix Factorization (NMF), KMeans, Logistic Regression · Python, NLTK, scikit-learn | [Notebook](<BBC News Classification/BBC News Classification Kaggle.ipynb>) · [Kaggle submission](<BBC News Classification/KAGGLE_SUBMISSION.PNG>) |
+| 3 | [Single-Cell Perturbations Analysis](#6-single-cell-perturbations-analysis) · Bioinformatics, unsupervised learning | EDA, K-Means, DBSCAN, Agglomerative Clustering, dimensionality reduction · Python, scikit-learn | [Notebook](<Open Problems Single Cell Perturbation - Project/OPEN PROBLEMS SINGLE CELL PERTURBATIONS _MSDS.ipynb>) |
+| 4 | [Histopathologic Cancer Detection](#7-histopathologic-cancer-detection) · Computer vision, medical imaging | CNN baseline, VGG-16, ResNet50, InceptionV3 · Python, TensorFlow | [Notebook](<CNN Cancer Detection Project/CNN_Cancer_Detection_Project.ipynb>) |
+| 5 | [Disaster Tweet Classification](#8-disaster-tweet-classification) · NLP | LSTM variants, GRU, hyperparameter tuning · Python, TensorFlow, Keras Tuner | [Notebook](<NLP Disaster Tweets Kaggle Mini-Project/NLP_Disaster_Tweets_Kaggle_Mini_Project.ipynb>) |
+| 6 | [Monet-Style Image Generation with GANs](#9-monet-style-image-generation-with-gans) · Generative models | GAN (generator and discriminator), FID / MiFID evaluation · Python, TensorFlow | [Notebook](<GAN Project/GAN-Project.ipynb>) |
+| 7 | [Invasive Species Detection](#10-invasive-species-detection) · Computer vision, environmental monitoring | InceptionResNetV2 with Keras Tuner hyperparameter tuning · Python, TensorFlow | [Notebook](<Invasive Species Monitoring/Invasive- Species-Monitoring-Project.ipynb>) |
+| 8 | [New York City Shooting Incident Data Analysis](#11-new-york-city-shooting-incident-data-analysis) · Public safety, descriptive analytics | Data cleaning, geospatial and temporal visualization · R, tidyverse, ggplot2, ggmap, plotly | [Project folder](<NYPD Shotting Incidents Project>) · [Report (HTML)](<NYPD Shotting Incidents Project/NYPD_Shooting_Incident_Project.html>) |
+| 9 | [Analysis of the Impacts of COVID-19](#12-analysis-of-the-impacts-of-covid-19) · Public health, descriptive and predictive analytics | SEMMA methodology, Generalized Additive Models (GAM) · R, tidyverse, mgcv | [Project folder](<Analysis of the Impacts of COVID-19>) · [Report (HTML)](<Analysis of the Impacts of COVID-19/Covid_19_Project.html>) |
+| 10 | [Data Scientist Job Market in the UK (2024)](#13-data-scientist-job-market-in-the-uk-2024) · Data visualization, labor market | Exploratory analysis and interactive visualizations · Python, pandas, Altair, Plotly, Streamlit | [Project folder](<Data Scientist Job Market UK>) · [Interactive app](https://huggingface.co/spaces/willianpina/trends-and-salaries) |
+| 11 | [Supervised Text Classification for Marketing Analytics](#14-supervised-text-classification-for-marketing-analytics) · NLP, contextual advertising | Transformer model (DistilBERT) via ktrain · Python, TensorFlow 2.15, Docker | [Project folder](<Supervised Text Classification for Marketing Analytics>) |
 
 ---
 
-### 3. Single-Cell Perturbations Analysis Project
+## 3. Repository structure
 
-#### Introduction
-
-Welcome to our project repository where we unravel the mysteries of single-cell perturbations in the dynamic field of biotechnology and data science. Leveraging a rich dataset from a Kaggle competition focused on open problems in single-cell perturbations, we aim to foster groundbreaking discoveries in cellular responses to small molecule drug perturbations.
-
-#### Background
-
-Our project is centered around a novel dataset created using human peripheral blood mononuclear cells (PBMCs). This dataset, derived from a meticulous experiment involving 144 compounds from the LINCS Connectivity Map dataset, offers a rich multi-omic background, providing a fertile ground for establishing biological priors that elucidate the susceptibility of specific genes to perturbation responses in various biological contexts.
-
-#### Objective
-
-The primary goal of this endeavor is to develop predictive models capable of accurately forecasting cellular responses to small molecule drug perturbations. Our objectives are multi-faceted, encompassing:
-
-1. **Data Exploration and Understanding**: Through comprehensive EDA, we aim to unearth underlying patterns and grasp the biological context of the data.
-2. **Model Development**: Utilizing unsupervised learning techniques, primarily focusing on matrix factorization methods, we aspire to build predictive models and juxtapose them against supervised learning models to discern the strengths and weaknesses of each approach.
-3. **Performance Evaluation**: This involves rigorous testing of the models to gauge their predictive accuracy and robustness.
-4. **Improvement and Optimization**: We are committed to continually refining our models, overcoming limitations, and enhancing their predictive accuracy.
-
-#### Significance
-
-This project stands as a beacon in the confluence of data science and biotechnology, striving to spearhead advancements in medicine through predictive analysis of cellular responses to drug perturbations. It promises not only a substantial learning curve for participants but also a potential pathway to revolutionary discoveries in the medical field.
-
-#### Structure
-
-Our project is structured into two pivotal phases:
-
-1. **Exploration and Understanding**: A deep dive into the dataset to understand the biological context and uncover underlying patterns through detailed EDA.
-2. **Model Development and Evaluation**: This phase is dedicated to the development of predictive models using unsupervised learning techniques, followed by a rigorous evaluation to ascertain their performance and potential areas for improvement.
-
-#### Getting Started
-
-To get started with the project, navigate through the repository to find detailed documentation on each phase of the project, including the methodologies employed, the results obtained, and the conclusions derived from the analysis.
-
-We invite collaborators and enthusiasts to join us in this analytical journey to unlock the potential of unsupervised learning in the realm of single-cell perturbations analysis. Feel free to contribute, suggest improvements, and raise issues as we collectively work towards a deeper understanding of cellular responses to drug perturbations.
-
-Link: [Open Problems Single Cell Perturbations](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/Open%20Problems%20Single%20Cell%20Perturbation%20-%20Project/OPEN%20PROBLEMS%20SINGLE%20CELL%20PERTURBATIONS%20_MSDS.ipynb)
-
----
-### 4. Histopathologic Cancer Detection Project
-#### Introduction
-Welcome to our project repository, where we delve into the realm of histopathologic cancer detection. Leveraging a comprehensive dataset from a Kaggle competition, we aim to make significant strides in the field of digital pathology and machine learning. 
-
-#### Background
-Our project revolves around a dataset modified from the PatchCamelyon (PCam) benchmark dataset. This dataset consists of small patches of images taken from larger digital pathology scans. The data includes 220,025 training images and 57,458 test images, focusing on a 32x32 pixel region for binary classification - identifying metastatic cancer.
-
-#### Objective
-The primary goal of this initiative is to develop machine learning algorithms capable of identifying metastatic cancer in small patches of images. Our objectives include:
-
-- **Data Exploration and Understanding**: Through thorough EDA, we intend to discover underlying patterns and understand the medical context of the data.
-  
-- **Model Development**: We are focusing on developing various machine learning models, including CNN, VGG-16, ResNet50, and InceptionV3, to evaluate their strengths and weaknesses in tackling this particular problem.
-  
-- **Performance Evaluation**: Rigorous testing of the models based on the area under the ROC curve, the evaluation metric for the Kaggle competition.
-  
-- **Improvement and Optimization**: We are committed to refining our models through hyperparameter tuning, data augmentation, and potentially ensemble methods to enhance their performance.
-
-#### Significance
-This project serves as an intersection between machine learning and digital pathology, aiming to advance medical diagnoses through the predictive analysis of pathology scans. It offers a steep learning curve for participants and opens doors for innovative solutions in cancer detection.
-
-#### Structure
-Our project is structured into two primary phases:
-
-- **Exploration and Understanding**: A comprehensive analysis of the dataset to understand its medical relevance and discover underlying patterns.
-  
-- **Model Development and Evaluation**: This phase is dedicated to the construction and rigorous evaluation of machine learning models tailored to the specific challenges posed by histopathologic cancer detection.
-
-#### Getting Started
-To get involved with the project, navigate through the repository to find in-depth documentation on each phase, including methodologies, results, and conclusions.
-
-We invite enthusiasts and collaborators to join us in this analytical journey to unlock the potential of machine learning in the field of histopathologic cancer detection. Feel free to contribute, suggest improvements, and raise issues as we collaboratively work towards more effective and efficient cancer detection solutions.
-
-Link: [Histopathologic Cancer Detection](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/CNN%20Cancer%20Detection%20Project/CNN_Cancer_Detection_Project.ipynb)
-
+| Folder | Main artifacts |
+| --- | --- |
+| [ENEM 2022 - Project](<ENEM 2022 - Project>) | `ENEM_2022_Project.ipynb` |
+| [BBC News Classification](<BBC News Classification>) | `BBC News Classification Kaggle.ipynb`, `KAGGLE_SUBMISSION.PNG` |
+| [Open Problems Single Cell Perturbation - Project](<Open Problems Single Cell Perturbation - Project>) | `OPEN PROBLEMS SINGLE CELL PERTURBATIONS _MSDS.ipynb` |
+| [CNN Cancer Detection Project](<CNN Cancer Detection Project>) | `CNN_Cancer_Detection_Project.ipynb` |
+| [NLP Disaster Tweets Kaggle Mini-Project](<NLP Disaster Tweets Kaggle Mini-Project>) | `NLP_Disaster_Tweets_Kaggle_Mini_Project.ipynb`, `train.csv`, `test.csv` |
+| [GAN Project](<GAN Project>) | `GAN-Project.ipynb`, helper modules in `functions/`, generated figures in `figures_transformed/`, dev container configuration |
+| [Invasive Species Monitoring](<Invasive Species Monitoring>) | `Invasive- Species-Monitoring-Project.ipynb`, helper modules in `functions/`, dev container configuration |
+| [NYPD Shotting Incidents Project](<NYPD Shotting Incidents Project>) | `NYPD_Shooting_Incident_Project.Rmd`, `NYPD_Shooting_Incident_Project.html`, `NYPD_Shooting_Incident_Presentation.pptx`, `NYPD_Shooting_Map.png` |
+| [Analysis of the Impacts of COVID-19](<Analysis of the Impacts of COVID-19>) | `Covid_19_Project.Rmd`, `Covid_19_Project.html`, source and processed CSV files |
+| [Data Scientist Job Market UK](<Data Scientist Job Market UK>) | `Final_Project.ipynb`, `Final_Project.html`, `app.py` (Streamlit), `requirements.txt`, `data/` |
+| [Supervised Text Classification for Marketing Analytics](<Supervised Text Classification for Marketing Analytics>) | Notebook, `Dockerfile`, `docker-compose.yml`, `requirements.txt` |
 
 ---
 
-### 5. Disaster Tweet Classification Project
+## 4. Predictive Analysis of ENEM 2022 Performance
 
-#### Introduction
+Analysis of the ENEM 2022 (Exame Nacional do Ensino Médio) microdata to study the factors
+associated with student performance and to forecast outcomes with supervised learning.
 
-Welcome to the Disaster Tweet Classification Project repository. This project aims to make a significant impact in the field of Natural Language Processing by tackling the problem of classifying tweets related to real-world disasters. The data for this initiative is derived from a Kaggle competition and serves as an excellent starting point for those interested in NLP.
+- **Data:** ENEM 2022 microdata from the official INEP portal, with 3,476,105 entries and 30 variables covering demographics and performance.
+- **Preparation:** removal of features with more than 60% missing values, imputation of the remaining missing values (median or mode according to the variable), correlation analysis and univariate feature selection (ANOVA F-test) keeping the top 20 features for the target `FINAL_GRADE`. Q006 (family income range) had the highest F-test score.
+- **Regression:** linear regression and Random Forest regressor on `FINAL_GRADE`; both showed low explanatory power (Random Forest R² of approximately -0.021).
+- **Classification:** `FINAL_GRADE` segmented into five bands (A to E), together with age (`TP_FAIXA_ETARIA`) and income (`Q006`) segments.
 
-#### Background
+| Classification metric | Value |
+| --- | ---: |
+| Overall accuracy | 26.28% |
+| ROC-AUC, class 0 / class 4 | 0.63 / 0.63 |
+| ROC-AUC, class 2 (lowest) | 0.52 |
+| Micro-average and macro-average ROC-AUC | 0.59 |
 
-This project revolves around a dataset comprising 7,613 training tweets and 3,263 test tweets. These tweets are annotated with various features like ID, text content, geographical location, and keyword. The main objective is to classify whether a tweet is related to a real disaster or not.
+The notebook notes that the model identifies the extreme bands (classes 0 and 4) better than the intermediate ones, and lists feature engineering, hyperparameter tuning and handling of class imbalance as improvement paths.
 
-#### Objective
-
-The primary goal of this project is to:
-- Conduct extensive Exploratory Data Analysis (EDA) to understand the underlying patterns and contexts within the tweets.
-- Develop machine learning models, focusing on NLP techniques, to classify tweets effectively.
-- Evaluate the performance rigorously based on the F1 score, which is the evaluation metric for the Kaggle competition.
-- Continuously refine and optimize the model through techniques like hyperparameter tuning.
-
-#### Significance
-
-The significance of this project lies at the intersection of Natural Language Processing and crisis management. It aims to automate the process of identifying urgent tweets, thus potentially aiding disaster relief organizations and news agencies.
-
-#### Structure
-
-Our project is structured into two primary phases:
-1. **Exploration and Understanding**: In-depth analysis and understanding of the dataset, its features, and the challenge it poses.
-2. **Model Development and Evaluation**: This phase is dedicated to the construction, training, and evaluation of machine learning models suited for this particular NLP challenge.
-
-#### Getting Started
-
-To dive into this project, navigate through the repository to find comprehensive documentation on each phase, including methodologies, results, and conclusions.
-
-#### Contributing
-
-We invite contributors and enthusiasts to join us in this analytical journey. Feel free to contribute, suggest improvements, and raise issues as we collaboratively work towards a more effective disaster tweet classification system.
-
-
-Link: [Disaster Tweet Classification Project](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/NLP%20Disaster%20Tweets%20Kaggle%20Mini-Project/NLP_Disaster_Tweets_Kaggle_Mini_Project.ipynb)
+Notebook: [ENEM_2022_Project.ipynb](<ENEM 2022 - Project/ENEM_2022_Project.ipynb>)
 
 ---
 
-### 6. Monet-Style Image Generation with GANs
+## 5. BBC News Classification
 
-#### Introduction
-Welcome to the Monet-Style Image Generation Project. This initiative bridges the gap between art and technology, utilizing Generative Adversarial Networks (GANs) to recreate the distinctive style of Claude Monet. Derived from a Kaggle competition, this project serves as an ideal springboard for those interested in the convergence of machine learning and art.
+Kaggle notebook analysis of the BBC News dataset, whose articles are labeled into five
+categories (business, tech, sports, entertainment and politics), combining unsupervised
+topic modeling and supervised classification.
 
-#### Background
-Our challenge revolves around creating a GAN capable of generating 7,000 to 10,000 images mirroring the style of Monet. This endeavor not only tests the limits of computer vision and generative modeling but also explores the intriguing domain where data science meets art.
+- **EDA:** category distribution, article length distribution, tokenization, stemming, lemmatization and word statistics.
+- **Feature extraction:** TF-IDF vectorization and chi-squared selection of the top 2,000 features (1,490 documents).
+- **Unsupervised models:** Non-negative Matrix Factorization (NMF) for topic extraction, with grid search over hyperparameters, and KMeans; Kaggle submission of the unsupervised results.
+- **Supervised comparison:** Logistic Regression trained on increasing shares of the labeled training data.
 
-#### Objective
-The main goals of this project are to:
-- Develop and train a GAN that can successfully mimic Monet's artistic style.
-- Conduct thorough evaluations using the Memorization-informed Fréchet Inception Distance (MiFID) metric to ensure the quality and originality of the generated images.
-- Explore the creative capacities of GANs in transcending traditional boundaries of art reproduction.
+| Model | Training data used | Test accuracy |
+| --- | ---: | ---: |
+| Logistic Regression | 10% | 71.48% |
+| Logistic Regression | 20% | 92.28% |
+| Logistic Regression | 50% | 95.30% |
+| Logistic Regression | 100% | 95.97% |
+| KMeans (no labels during training) | 100% | 86.24% |
 
-#### Significance
-This project stands at the forefront of artistic innovation, demonstrating the potential of GANs in creating art. It’s a testament to how far the field of computer vision has evolved, showcasing the ability of algorithms to not just replicate but creatively contribute to the world of art.
+The notebook also discusses the limitations of scikit-learn's Non-negative Matrix Factorization implementation.
 
-#### Structure
-Our project is structured into several key phases:
-- **Data Preparation:** Understanding and processing the datasets of Monet paintings and photos.
-- **Model Development:** Designing and training the generator and discriminator models within the GAN.
-- **Evaluation and Refinement:** Rigorously evaluating the generated images using MiFID and refining the model for better performance.
-
-#### Getting Started
-To participate in this project, you can find detailed documentation on model architecture, training procedures, and evaluation methods within our repository. We provide resources and guidance every step of the way.
-
-#### Contributing
-We welcome contributions from enthusiasts, artists, and data scientists alike. Your insights, improvements, and discussions are invaluable as we push the boundaries of what's possible in the fusion of art and machine learning.
-
-#### Project Link
-Link: [Monet-Style Image Generation with GANs](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/GAN%20Project/GAN-Project.ipynb)
+Notebook: [BBC News Classification Kaggle.ipynb](<BBC News Classification/BBC News Classification Kaggle.ipynb>) · Submission record: [KAGGLE_SUBMISSION.PNG](<BBC News Classification/KAGGLE_SUBMISSION.PNG>)
 
 ---
 
-### 7. Invasive Species Detection with Computer Vision Techniques
+## 6. Single-Cell Perturbations Analysis
 
-#### Introduction
-Welcome to the Invasive Species Detection Project using Computer Vision Techniques. This project aims to apply the latest technologies in computer vision and machine learning to address significant ecological challenges, specifically the monitoring of invasive species such as the invasive hydrangea.
+Unsupervised learning project on the Kaggle *Open Problems – Single-Cell Perturbations*
+dataset, built from human peripheral blood mononuclear cells (PBMCs) and 144 compounds from
+the LINCS Connectivity Map, to study cellular responses to small-molecule drug perturbations.
 
-#### Background
-The presence of invasive species like kudzu in Georgia and cane toads in over a dozen countries poses a substantial threat to the environment. Effective tracking of these species is essential, yet current methods are costly and inefficient due to the vast area that needs to be covered.
+- **Scope:** data gathering and provenance, formulation of the unsupervised learning problem, EDA (dataset components, correlation analysis, transformations, cleaning, outlier analysis and variance-based feature review) and unsupervised modeling.
+- **Models compared:** K-Means, DBSCAN and Agglomerative Clustering, evaluated with the silhouette score.
+- **Result recorded in the notebook:** Agglomerative Clustering achieved the highest silhouette score, 0.0795; most data points (607) fall into a single cluster, with the remaining clusters holding 1 to 4 points.
 
-#### Objective
-The main goal of this project is to develop computer vision algorithms that can accurately identify the presence of invasive species in images of forests and foliage, making monitoring more affordable and reliable.
-
-#### Significance
-This project highlights the potential of computer vision in contributing to ecological problem solutions, demonstrating how algorithms can assist in environmental conservation initiatives.
-
-#### Structure
-The project is divided into several key phases:
-
-- **Data Preparation**: Processing of relevant image datasets.
-- **Model Development**: Using machine learning techniques to train models capable of identifying invasive species.
-- **Evaluation and Refinement**: Rigorous model evaluation using the AUC-ROC metric and continuous refinement for better performance.
-
-#### Getting Started
-You will find detailed documentation on model architecture, training procedures, and evaluation methods in our repository. We provide resources and guidance at every step of the way.
-
-#### Contributing
-We invite enthusiasts, artists, and data scientists to contribute with insights, improvements, and discussions. Your contributions are valuable as we explore the limits of what's possible in the fusion of technology and environmental conservation.
-
-#### Project Link
-Link: [Invasive Species Detection with Computer Vision Techniques](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/Invasive%20Species%20Monitoring/Invasive-%20Species-Monitoring-Project.ipynb)
-
+Notebook: [OPEN PROBLEMS SINGLE CELL PERTURBATIONS _MSDS.ipynb](<Open Problems Single Cell Perturbation - Project/OPEN PROBLEMS SINGLE CELL PERTURBATIONS _MSDS.ipynb>)
 
 ---
 
-### 8. New York City Shooting Incident Data Analysis
+## 7. Histopathologic Cancer Detection
 
-#### Introduction
-This project conducts a detailed descriptive analysis of the New York City Shooting Incident dataset. We use analytical methods to extract insights and identify patterns in the shooting records. The goal is to present the findings during the third week of the Master's in Data Science course at the University of Colorado Boulder.
+Binary image classification of small patches from digital pathology scans to identify
+metastatic cancer, using a modified version of the PatchCamelyon (PCam) benchmark from Kaggle.
 
-#### Repository Structure
-The repository is divided into specific sections to ensure a comprehensive understanding of the analysis process:
+| Dataset characteristic | Value |
+| --- | --- |
+| Training images | 220,025 (130,908 labeled 0, no tumor tissue; 89,117 labeled 1, tumor tissue) |
+| Test images | 57,458 |
+| Image size | 96 × 96 pixels, classified on the central 32 × 32 pixel region |
+| Competition metric | Area under the ROC curve (AUC-ROC) |
 
-- **About the Dataset and Project**: Detailed description of the origin and structure of the dataset, including information on how it is updated and maintained.
-- **Dataset Description**: Exploration of the metadata to provide a clear summary of each column, helping to understand the variables available for analysis.
-- **Importing, Cleaning, and Organizing**: Processes of data importation, handling missing values, adjusting data types, and removing irrelevant columns for analysis.
-- **Visualizations and Analysis**: Data aggregation and creation of visualizations to answer preliminary project questions. Includes georeferenced and temporal analyses of the incidents.
+Models compared on AUC-ROC:
 
-#### Contribution and Collaboration
-We encourage the participation of data scientists, criminologists, and policy makers to enrich this project. Contributions can be made by forking the repository, opening issues, and submitting pull requests. We value all contributions and are excited to collaborate on developing a robust analytical tool.
+| Model | AUC-ROC | Remark recorded in the notebook |
+| --- | ---: | --- |
+| Basic CNN | 0.90 | Excellent performance for a basic model |
+| VGG-16 | 0.98 | Best result, computationally expensive |
+| ResNet50 | 0.80 | Behind VGG-16 and the basic CNN |
+| InceptionV3 | 0.88 | Very good performance, more resource-efficient than VGG-16 |
 
-#### Objectives
-The project focuses on two main objectives:
-
-- **Pattern Discovery**: Identification of patterns and relationships in the data that may guide crime prevention strategies.
-- **Considerations for Predictive Modeling**: Although we have not developed a predictive model, we identified the presence of the STATISTICAL_MURDER_FLAG variable, which could be used as a response variable in future predictive analyses.
-
-#### Future Prospects
-This project provides a foundation for future research in public safety and criminal analysis. We look forward to subsequent advancements that can refine predictive modeling techniques, contributing to urban safety through well-informed policies and strategic planning.
-
-For more information and access to the dataset, visit the dataset link: [NYPD Shooting Incident Data (Historic)](https://catalog.data.gov/dataset/nypd-shooting-incident-data-historic).
-
-#### Project Link
-Link: [New York City Shooting Incident Data Analysis](https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/NYPD%20Shotting%20Incidents%20Project).
+Notebook: [CNN_Cancer_Detection_Project.ipynb](<CNN Cancer Detection Project/CNN_Cancer_Detection_Project.ipynb>)
 
 ---
 
-### 9. Analysis of the Impacts of COVID-19 on Global Populations
+## 8. Disaster Tweet Classification
 
-#### Introduction
-This academic project conducts an in-depth analysis of COVID-19 data, focusing on daily records of confirmed cases and virus-related deaths. The data, collected and consolidated from various global sources, are crucial for understanding the pandemic's impact, particularly in countries with populations larger than Brazil. This project is part of the Master's in Data Science program at the University of Colorado Boulder and aims to present findings in the third week of the course.
+NLP mini-project on the Kaggle disaster tweets dataset: classify whether a tweet refers to
+a real disaster. The data has 7,613 training tweets and 3,263 test tweets, with fields such
+as ID, text, location and keyword. The competition metric is the F1-score.
 
-#### Repository Structure
-The repository is organized into specific sections to facilitate a comprehensive understanding of the analysis process:
+- **Models:** LSTM-based architectures, including a base LSTM, a tuned base LSTM, an LSTM with batch normalization, a stacked LSTM and a GRU architecture.
+- **Result recorded in the notebook:** the Stacked LSTM obtained the best F1-score (approximately 0.727) and the best AUC-ROC (approximately 0.759).
+- **Observations:** hyperparameter tuning, stacked LSTM and GRU worked; the notebook suggests Transformer architectures as a further step.
 
-- **About the Dataset and Project**: Detailed description of the dataset's origin and structure, including information on updates and maintenance.
-- **Dataset Description**: Exploration of the metadata to provide a clear summary of each column, aiding in understanding the variables available for analysis.
-- **Importing, Cleaning, and Organizing**: Processes of data importation, handling missing values, adjusting data types, and removing irrelevant columns for analysis.
-- **Visualizations and Analysis**: Data aggregation and creation of visualizations to answer preliminary project questions, including georeferenced and temporal analyses of the incidents.
-
-#### Contribution and Collaboration
-We encourage participation from data scientists, epidemiologists, and policy makers to enrich this project. Contributions can be made by forking the repository, opening issues, and submitting pull requests. We value all contributions and are excited to collaborate on developing a robust analytical tool.
-
-#### Objectives
-The project focuses on two main objectives:
-
-- **Pattern Discovery**: Identification of patterns and relationships in the data that may guide public health strategies.
-- **Considerations for Predictive Modeling**: While a predictive model has not been developed yet, the analysis could provide insights for future modeling efforts.
-
-#### Future Prospects
-This project lays the groundwork for future research in public health and epidemiology. We look forward to subsequent advancements that can refine predictive modeling techniques, contributing to global health safety through well-informed policies and strategic planning.
-
-#### Data Description
-The datasets used in this study include several key variables, such as:
-
-- **Countries**: The name of the country.
-- **Lat** and **Long**: Geographic coordinates for each location.
-- **Date**: The date of the recorded data.
-- **Cases**: Number of confirmed cases.
-- **Deaths**: Number of confirmed deaths.
-
-#### Data Sources
-The data for this study were extracted from the following sources:
-
-- Daily data on confirmed cases and deaths: Various global repositories.
-- Country population reference: Relevant global datasets.
-
-#### Methodology
-This project employs a structured methodology to analyze COVID-19 data, focusing on the following steps:
-
-- **Sample**: Selection of countries with populations larger than Brazil to ensure a representative demographic scale.
-- **Explore**: Examination of data through visualizations and descriptive statistics to identify trends and anomalies.
-- **Modify**: Data wrangling to standardize datasets for accurate analysis, including handling missing values and data inconsistencies.
-- **Model**: Application of statistical and machine learning models to estimate trends and predict future scenarios.
-- **Assess**: Evaluation of model accuracy and reliability through cross-validation and analysis of results to determine public health implications.
-
-This study aims not only to understand but also to systematically document the patterns of dissemination and impact of the virus, contributing to future research and interventions in global public health.
-
-For more information and access to the dataset, visit the dataset link: [COVID-19 Data Repository](https://github.com/CSSEGISandData/COVID-19).
-
-#### Project Link
-Link: [Analysis of the Impact of COVID-19](https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/Analysis%20of%20the%20Impacts%20of%20COVID-19)
+Notebook: [NLP_Disaster_Tweets_Kaggle_Mini_Project.ipynb](<NLP Disaster Tweets Kaggle Mini-Project/NLP_Disaster_Tweets_Kaggle_Mini_Project.ipynb>)
 
 ---
 
-### 10. Analysis of Data Scientist Job Market in the UK (2024)
+## 9. Monet-Style Image Generation with GANs
 
-#### Introduction
-This academic project delves into the data science job market in the United Kingdom, focusing on key trends such as salary variation, required skills, and the influence of company ratings on job attractiveness. The dataset, sourced from Glassdoor, provides detailed information on job listings, including company names, job titles, salary ranges, and required skills. This project is part of the Master's in Data Science curriculum and is aligned with the objectives of exploring the trends in demand for data scientists, both regionally and skill-wise. The findings will be presented as part of the course's final project evaluation.
+Generative Adversarial Network trained to generate images in the style of Claude Monet,
+from the Kaggle competition that asks for 7,000 to 10,000 Monet-style images.
 
-#### Repository Structure
-The repository is divided into distinct sections to enable a clear understanding of the project and its objectives:
+- **EDA:** visual comparison of Monet paintings and photos, color histograms, edge detection, Gabor filters, Fourier transform, PCA and class distribution (more photos than Monet paintings).
+- **Model:** generator that maps a noise vector to an image and discriminator that distinguishes real from generated images, trained adversarially.
+- **Evaluation:** FID and MiFID (Memorization-informed Fréchet Inception Distance). The notebook records FID and MiFID of approximately 3664 and notes that this high value indicates a significant difference from the reference images.
+- **Suggested improvement:** CycleGAN, following the paper at https://arxiv.org/pdf/1703.10593.pdf.
 
-- **About the Dataset and Project**: This section provides a thorough description of the dataset, including its origin, key attributes, and maintenance.
-- **Dataset Description**: Explores the metadata to clarify the variables available for analysis, such as company ratings, job locations, salary ranges, and required skills.
-- **Data Cleaning and Organization**: Details the processes of importing, cleaning, and organizing the dataset, including how missing values and data inconsistencies were addressed.
-- **Visualizations and Analysis**: Displays a variety of visualizations and analyses that answer the key project questions, focusing on salary trends, skill requirements, and company ratings.
-  
-#### Contribution and Collaboration
-Contributions from the data science community are highly encouraged. Data scientists, HR professionals, and students are welcome to fork the repository, open issues, and submit pull requests to improve the project's insights. Collaboration is highly appreciated to enhance the understanding of the evolving data science job market in the UK.
-
-#### Objectives
-This project focuses on the following main objectives:
-
-1. **Analyze Salary Variation**: Understand how salaries for data science roles vary across different cities and regions in the UK.
-2. **Identify In-Demand Skills**: Discover the most sought-after skills for data scientists and their impact on salaries.
-3. **Assess Company Ratings and Remote Opportunities**: Explore whether highly-rated companies offer higher salaries or more opportunities for remote work.
-
-#### Future Prospects
-This project lays a strong foundation for future analysis of the data science job market, particularly as it evolves post-pandemic. The visualizations and insights could serve as a valuable resource for job seekers and employers alike. Future enhancements could involve expanding the dataset to include international job markets and further refining the predictive models for salary trends and skill demand.
-
-#### Data Description
-The dataset used in this project contains several key variables, such as:
-
-- **Company**: The name of the company offering the job position.
-- **Company Score**: The rating given to the company by employees.
-- **Job Title**: The specific job role being advertised.
-- **Date**: The date the job listing was posted.
-- **Salary**: The estimated salary range for the position.
-- **Skills**: A list of required skills for the job role.
-- **Estimation Type**: Indicates whether the salary was estimated by the company or the job listing platform.
-- **Remote**: Specifies whether the job is remote or on-site.
-- **City** and **Country**: The location of the job.
-
-#### Data Sources
-The data for this study were extracted from the following source:
-
-- [Data Scientist Job Roles in the UK Dataset](https://www.kaggle.com/datasets/emreksz/datascientistjobrolesinuk)
-
-#### Methodology
-This project follows a structured methodology to analyze the UK job market for data scientists:
-
-1. **Sample**: Selection of job listings specific to the UK to reflect regional trends and market conditions.
-2. **Explore**: Utilize descriptive statistics and visualizations to identify trends in salary, skills, and company ratings.
-3. **Modify**: Clean and preprocess the dataset to ensure accurate and reliable analysis, including addressing missing values and formatting inconsistencies.
-4. **Model**: Implement data visualizations and predictive analyses to forecast salary trends and demand for specific skills.
-5. **Assess**: Evaluate the visualizations through user feedback and refinement to ensure clarity and usability.
-
-This analysis aims to provide a comprehensive view of the job market for data scientists in the UK, guiding career planning and recruitment strategies.
-
-#### Project Links
-- [Analysis of Data Scientist Job Market in the UK - GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/Data%20Scientist%20Job%20Market%20UK)
-- [Interactive App on Hugging Face](https://huggingface.co/spaces/willianpina/trends-and-salaries)
+Notebook: [GAN-Project.ipynb](<GAN Project/GAN-Project.ipynb>) · Folder: [GAN Project](<GAN Project>)
 
 ---
-### 11. Predictive Analysis of Supervised Text Classification for Marketing Analytics  
 
-#### Introduction  
-Contextual advertising is an essential component of digital marketing, enabling brands to place their ads in environments that align with their target audience’s interests. In this project, we build a deep learning model capable of identifying news articles that mention **health and wellness**, which can be used by brands like **Theragun** to optimize their media buying strategies.  
+## 10. Invasive Species Detection
 
-By leveraging supervised learning techniques, we aim to create an algorithm that can effectively classify headlines, making it possible to identify relevant content across the web and maximize the efficiency of contextual advertising efforts.  
+Computer vision project that identifies the presence of invasive hydrangea in forest
+images, addressing the cost of monitoring invasive species over large areas. The Kaggle
+competition metric is AUC-ROC.
 
-#### Objective  
-Our analysis revolves around the use of the HuffPost headlines dataset and focuses on two critical paths:  
+| Dataset characteristic | Value |
+| --- | --- |
+| Training images | 2,295 |
+| Test images | 1,531 |
 
-- **Classification Analysis**: Predicting whether a news headline is related to health and wellness content (combining the categories *Healthy Living* and *Wellness*), using supervised deep learning models.  
+- **Model:** InceptionResNetV2 adapted for binary classification.
+- **Tuning:** Keras Tuner hyperparameter search, training with different batch sizes and callbacks (EarlyStopping, ReduceLROnPlateau), selecting the configuration with the highest validation AUC.
+- **Result recorded in the notebook output:** validation AUC-ROC of 0.9979 for the best model.
 
-By processing and analyzing this rich dataset, we aim to generate insights and deliver an accurate model that supports marketing decisions, allowing brands to find the right context for their advertisements.  
+Notebook: [Invasive- Species-Monitoring-Project.ipynb](<Invasive Species Monitoring/Invasive- Species-Monitoring-Project.ipynb>)
 
-#### Collaboration  
-We welcome marketers, data scientists, machine learning enthusiasts, and digital strategists to collaborate and enrich this project. Through collaboration, we can improve contextual advertising strategies and build stronger machine learning models.  
+---
 
-#### Contribution  
-Feel free to fork the repository, open issues, and submit pull requests. Your contributions will be duly acknowledged, and we look forward to building a valuable tool for contextual advertising together.  
+## 11. New York City Shooting Incident Data Analysis
 
-#### The Data  
-This dataset was originally made available by **Rishabh Misra**, containing around **200,000 news headlines** published by **HuffPost** between 2012 and 2018. Each headline is classified into categories such as:  
+Descriptive analysis of the NYPD Shooting Incident Data (Historic), which records shooting
+incidents in New York City from 2006 onward, is updated quarterly and reviewed by the NYPD's
+Office of Management Analysis and Planning. Developed for the course *Data Science as a
+Field* (Professor Dr. Jane Wall).
 
-- POLITICS  
-- WELLNESS  
-- ENTERTAINMENT  
-- TRAVEL  
-- STYLE & BEAUTY  
-- PARENTING  
-- HEALTHY LIVING  
-- FOOD & DRINK  
-- BUSINESS  
-- SPORTS  
-- SCIENCE  
-- and others.  
+- **Process:** dataset and metadata description, import, cleaning (date and time conversion, type conversion, removal of unnecessary columns) and visualizations.
+- **Visualizations:** incident map, incidents by victim age group, monthly incidents by perpetrator gender, and a radial chart of incidents by hour.
+- **Objectives:** identify patterns that may inform prevention strategies and note variables, such as `STATISTICAL_MURDER_FLAG`, that could serve as response variables in future predictive modeling.
 
-Our task focused on building a binary classifier to predict whether a headline relates to **health and wellness** content.  
+Dataset: [NYPD Shooting Incident Data (Historic)](https://catalog.data.gov/dataset/nypd-shooting-incident-data-historic)
 
-#### Dr. Vargo's Benchmarks  
-The benchmark provided by Dr. Vargo for this challenge was:  
+Files: [Project folder](<NYPD Shotting Incidents Project>) · [R Markdown source](<NYPD Shotting Incidents Project/NYPD_Shooting_Incident_Project.Rmd>) · [Report (HTML)](<NYPD Shotting Incidents Project/NYPD_Shooting_Incident_Project.html>) · [Presentation](<NYPD Shotting Incidents Project/NYPD_Shooting_Incident_Presentation.pptx>) · [Map](<NYPD Shotting Incidents Project/NYPD_Shooting_Map.png>)
 
-| Metric        | Precision | Recall | F1-Score |
-|---------------|-----------|--------|----------|
-| Class 0       | 0.88      | 0.84   | 0.86     |
-| Class 1       | 0.85      | 0.89   | 0.87     |
-| **Accuracy**  |           |        | **0.86** |
-| **Macro Avg** | 0.86      | 0.86   | 0.86     |
-| **Weighted Avg** | 0.86   | 0.86   | 0.86     |
+---
 
-#### My Results  
-After model training and optimization, the final evaluation metrics were:  
+## 12. Analysis of the Impacts of COVID-19
 
-| Category        | Precision | Recall | F1-Score | Support |
-|-----------------|-----------|--------|----------|---------|
-| Healthy Living  | 0.80      | 0.62   | 0.70     | 1,375   |
-| Wellness        | 0.86      | 0.94   | 0.90     | 3,530   |
-| **Accuracy**    |           |        | **0.85** | 4,905   |
-| **Macro Avg**   | 0.83      | 0.78   | 0.80     | 4,905   |
-| **Weighted Avg**| 0.85      | 0.85   | 0.84     | 4,905   |
+Analysis of daily confirmed COVID-19 cases and deaths, focused on countries with
+populations larger than Brazil.
 
-The results demonstrate a strong ability to detect **wellness-related** headlines with high recall and precision. There is room for improvement in **healthy living** detection, especially increasing recall through further data tuning or augmentation.  
+- **Data:** Johns Hopkins CSSE time series of confirmed cases and deaths, plus the UID/ISO/FIPS lookup table for population. Variables include country, coordinates, date, cases and deaths.
+- **Methodology:** SEMMA (Sample, Explore, Modify, Model, Assess). Country-level records with population greater than or equal to Brazil's were selected, reshaped from wide to long format and joined.
+- **Modeling:** time series and generalized linear models were tested first; Generalized Additive Models (GAM, `mgcv`) were chosen for their flexibility with non-linear relationships, using data from the second half of 2022 onward.
+- **Discussion:** the report notes limits of the available variables, possible reporting biases and the effect of vaccination and virus mutation in 2022.
 
-### Project Link  
-Link: [Supervised Text Classification for Marketing Analytics](https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/Supervised%20Text%20Classification%20for%20Marketing%20Analytics)
+Dataset: [COVID-19 Data Repository by CSSE at Johns Hopkins University](https://github.com/CSSEGISandData/COVID-19)
 
+Files: [Project folder](<Analysis of the Impacts of COVID-19>) · [R Markdown source](<Analysis of the Impacts of COVID-19/Covid_19_Project.Rmd>) · [Report (HTML)](<Analysis of the Impacts of COVID-19/Covid_19_Project.html>)
 
+---
+
+## 13. Data Scientist Job Market in the UK (2024)
+
+Exploratory analysis of data scientist job postings in the United Kingdom, from the course
+*Fundamentals of Data Visualization*.
+
+- **Objectives:** analyze salary variation across UK cities and regions; identify the most in-demand skills; assess the relationship between company ratings, remote work and salaries.
+- **Variables:** company, company score, job title, date, salary, skills, estimation type, remote, city and country.
+- **Visualizations:** salary boxplots by city and by country, word cloud of skills, scatter plot of company rating versus salary.
+- **Findings recorded in the notebook:** London shows the widest salary range and some of the highest salaries; Leeds and Reading also show wide ranges; England has the widest range among the UK countries; Scotland and Northern Ireland show lower and more homogeneous salaries; Wales shows a relatively high median.
+
+Dataset: [Data Scientist Job Roles in the UK (Kaggle)](https://www.kaggle.com/datasets/emreksz/datascientistjobrolesinuk)
+
+Files: [Project folder](<Data Scientist Job Market UK>) · [Notebook](<Data Scientist Job Market UK/Final_Project.ipynb>) · [Report (HTML)](<Data Scientist Job Market UK/Final_Project.html>) · [Streamlit app source](<Data Scientist Job Market UK/app.py>) · [Interactive app on Hugging Face](https://huggingface.co/spaces/willianpina/trends-and-salaries)
+
+---
+
+## 14. Supervised Text Classification for Marketing Analytics
+
+Deep learning model that identifies news headlines related to health and wellness, for
+contextual advertising use cases such as the one described for the brand Theragun.
+
+- **Data:** HuffPost headlines dataset made available by Rishabh Misra, about 200,000 headlines published between 2012 and 2018. The notebook reports 17,827 headlines in WELLNESS and 6,694 in HEALTHY LIVING.
+- **Approach:** an initial model reached about 55% accuracy; the project then used the Transformer `distilbert-base-uncased` through ktrain.
+- **Environment:** Docker image based on `python:3.11-slim` with TensorFlow 2.15.0 and ktrain, serving JupyterLab on port 8888, with GPU reservation in `docker-compose.yml`.
+
+Benchmark referenced in the previous README (Dr. Vargo):
+
+| Metric | Precision | Recall | F1-Score |
+| --- | ---: | ---: | ---: |
+| Class 0 | 0.88 | 0.84 | 0.86 |
+| Class 1 | 0.85 | 0.89 | 0.87 |
+| **Accuracy** | | | **0.86** |
+| **Macro avg** | 0.86 | 0.86 | 0.86 |
+| **Weighted avg** | 0.86 | 0.86 | 0.86 |
+
+Results obtained:
+
+| Category | Precision | Recall | F1-Score | Support |
+| --- | ---: | ---: | ---: | ---: |
+| Healthy Living | 0.80 | 0.62 | 0.70 | 1,375 |
+| Wellness | 0.86 | 0.94 | 0.90 | 3,530 |
+| **Accuracy** | | | **0.85** | 4,905 |
+| **Macro avg** | 0.83 | 0.78 | 0.80 | 4,905 |
+| **Weighted avg** | 0.85 | 0.85 | 0.84 | 4,905 |
+
+Wellness headlines are detected with high precision and recall; Healthy Living recall is the main point identified for improvement.
+
+Files: [Project folder](<Supervised Text Classification for Marketing Analytics>) · [Notebook](<Supervised Text Classification for Marketing Analytics/Supervised_Text_Classification_for_Marketing_Analytics_Final_Project.ipynb>) · [Dockerfile](<Supervised Text Classification for Marketing Analytics/Dockerfile>)
+
+---
+
+## 15. License
+
+This repository is distributed under the [MIT License](LICENSE).
+
+<div align="center">
+
+<sub>Master of Science in Data Science · University of Colorado Boulder · Willian Pina</sub>
+
+</div>
